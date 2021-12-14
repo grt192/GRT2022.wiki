@@ -8,7 +8,7 @@ In the case of MetroMini, connections are soldered. (Someone fact-check me here.
 2. Connect G on encoder to GND on Arduino
 3. Connect A on encoder to some # pin on Arduino; do same for B. These numbers will be used in the code to read signals.
 
-Now for code:
+## Coding for an encoder
 In this example, A is connected to pin #2 and B is connected to pin #3.
 
 
