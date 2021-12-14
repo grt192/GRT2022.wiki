@@ -1,8 +1,7 @@
-## Quadrature Encoders
+# Quadrature Encoders
 The encoder in question: [AMT102-V](https://www.digikey.com/en/products/detail/cui-devices/AMT102-V/827015)
-Its detailed datasheet:
-# Wiring an encoder
-![pinout connector for AMT102-V](https://files.slack.com/files-pri/T023P5ETH2T-F02QJ9XFZN1/image.png)
+Its datasheet: https://www.cuidevices.com/product/resource/amt10.pdf
+## Wiring an encoder
 
 In the case of MetroMini, connections are soldered. (Someone fact-check me here.)
 1. Connect 5V on encoder to 5V on Arduino
@@ -62,7 +61,7 @@ In this example, A is connected to pin #2 and B is connected to pin #3.
 			Serial.println(counter);
 		}
 
-		// Remember last CLK state
+		// Remember last A state
 		lastStateA = currentStateA;
 
 		// Put in a slight delay to help debounce the reading
