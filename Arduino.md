@@ -1,5 +1,6 @@
 # Quadrature Encoders
 The encoder in question: [AMT102-V](https://www.digikey.com/en/products/detail/cui-devices/AMT102-V/827015)
+
 Its datasheet: https://www.cuidevices.com/product/resource/amt10.pdf
 ## Wiring an encoder
 
@@ -10,6 +11,11 @@ In the case of MetroMini, connections are soldered. (Someone fact-check me here.
 
 ## Coding for an encoder
 In this example, A is connected to pin #2 and B is connected to pin #3.
+
+Make sure you define the pin numbers for A and B connections.
+The code works by continually running `loop()`, which checks for a pulse (when pulse A has changed to HIGH). Then it will grab the B signal, the previous A signal, and the current A signal to determine whether the encoder is rotating CCW or CW, and the number of ticks. Variables `counter` and `currentDir` are updated.
+
+There are probably typos.
 
 
 	// Rotary Encoder Inputs
