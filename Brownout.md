@@ -1,4 +1,16 @@
-This section contains some resources for developing code that deals with brownout. I think the general approach is to determine the amount of current available for use, then divide that among each mechanism/subsystem. If the sum of the calculated currents for each subsystem is over the amount available, reduce the amount of current given to certain feature(s).
+### Resources
+
+https://github.com/spacecookies1868/frc2016/blob/master/robot/trunk/src/PowerController.cpp
+
+https://www.chiefdelphi.com/t/brownout-prevention/152001/
+
+https://docs.wpilib.org/en/stable/docs/software/roborio-info/roborio-brownouts.html
+
+https://docs.wpilib.org/en/stable/docs/software/can-devices/power-distribution-panel.html
+
+### My thoughts below:
+
+I think the general approach is to determine the amount of current available for use, then divide that among each mechanism/subsystem. If the sum of the calculated currents for each subsystem is over the amount available, reduce the amount of current given to certain feature(s).
 
 Brownout occurs when voltage drops below 7V, so you need to proactively calculate the amount of current that each subsystem is attempting to draw and scale that value down if it's too much (I think). WPILib's documentation on detecting and avoiding RoboRIO brownouts ([link here](https://docs.wpilib.org/en/stable/docs/software/roborio-info/roborio-brownouts.html)). It would probably be very helpful to read, especially the section on "Avoiding Brownouts" with the four steps. 
 
