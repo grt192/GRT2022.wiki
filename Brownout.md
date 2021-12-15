@@ -8,7 +8,7 @@ https://docs.wpilib.org/en/stable/docs/software/roborio-info/roborio-brownouts.h
 
 https://docs.wpilib.org/en/stable/docs/software/can-devices/power-distribution-panel.html
 
-### My thoughts below:
+### Alina's thoughts below:
 
 I think the general approach is to determine the amount of current available for use, then divide that among each mechanism/subsystem. If the sum of the calculated currents for each subsystem is over the amount available, reduce the amount of current given to certain feature(s).
 
