@@ -12,7 +12,11 @@ In the case of MetroMini, connections are soldered. (Someone fact-check me here.
 ## Coding for an encoder
 In this example, A is connected to pin #2 and B is connected to pin #3.
 
-Make sure you define the pin numbers for A and B connections.
+You can install the Arduino Encoder library (https://www.arduino.cc/reference/en/libraries/encoder/). See example code in the GitHub repository. You pass in pin numbers to the Encoder object constructor, which then allows you to read the encoder position.
+
+You can also write custom code, **as described below**:
+
+Define the pin numbers for A and B connections.
 The code works by continually running `loop()`, which checks for a pulse (when pulse A has changed to HIGH). Then it will grab the B signal, the previous A signal, and the current A signal to determine whether the encoder is rotating CCW or CW, and the number of ticks. Variables `counter` and `currentDir` are updated.
 
 There are probably typos.
