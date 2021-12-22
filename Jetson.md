@@ -3,6 +3,10 @@
 Check USB connection:
 `ls /dev/video0`
 
+Had to install video utils v4l2src
+
+Had to `sudo apt-get install libcanberra-gtk-module`
+
 Helpful links:
 
 https://towardsdatascience.com/getting-started-nvidia-jetson-nano-object-detection-and-classification-161ad566d594
