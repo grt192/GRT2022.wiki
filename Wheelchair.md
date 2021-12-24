@@ -3,13 +3,13 @@
 
 * https://www.powerstream.com/Wire_Size.htm
 
-**22AWG** -- 0.92 max current for power transmission, 7 max current for chassis wiring
+**22AWG** -- 0.92 max current for power transmission, 7 max current for chassis wiring. Quick Internet searches indicate that 22 gauge should generally work for anything connected to the Arduino. It will also fit into the female pin headers; also, CAN wires are generally 22 gauge so it'll fit into the brassy CAN crimps.
 
 24AWG
 
 26AWG 
 
-## Components:
+## Components
 
 1. Arduino Uno
 2. Breaker
@@ -20,16 +20,23 @@
 7. Servo
 8. AMT10 Encoder
 
-## Cables needed:
+## Cables needed
 
-### To AMT10 Encoder from Arduino:
+### AMT10 Encoder
 
-B
+[Datasheet](https://www.cuidevices.com/product/resource/amt10.pdf)
 
-5V
+Draws VERY little current (like 2mA max). Use 22AWG because the encoder housings (Molex 50-57-9405 Housing, Molex 16-02-0086 Terminals) are sized for 22AWG.
 
-A
+5-pin housings and terminals:
+* FEMALE HOUSING: Molex 50-57-9405 Housing
+* FEMALE TERMINAL: Molex 16-02-0086 Terminals
+* MALE HOUSING: Molex 70107-0004 Housing
+* MALE TERMINAL: Molex 16020114 Terminals
 
-X
+Cable (Arduino to Connector): 
+Bare A, B, GND and 5V --- A, B, GND, and 5V are crimped into Female Terminals and put into Female Housing.
 
-GND **TODO** Twisted into general Arduino GND. 
+Cable (Connector to Encoder):
+Male Terminals and Male Housing --- Female Terminals and Female Housing
+ 
