@@ -47,14 +47,23 @@ Cables for A, B, GND, 5V wires:
 
 ### TalonSRX
 
+[Talon User Guide](https://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
+
+Cables for CAN:
 * CAN wires sticking out of Talon should have either Male or Female Housing
-* PWM cable
+* PWM cable (outside controls box)
     * Male --- Female
-* PWM cable
+* PWM cable (inside controls box)
     * Bare -- Male or Female depending on the Talon
 
-White to Yellow
-Black to Green
+White to Yellow, Black to Green
+
+Cables for V/GND:
+* Black and red cables coming out of Talon should have Anderson connector
+* Longer cable (outside controls box)
+    * Anderson --- Anderson
+* Cable (inside controls box)
+    * Anderson -- Bare
 
 ### Arduino Wires
 
