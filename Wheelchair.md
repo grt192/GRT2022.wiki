@@ -40,6 +40,22 @@ Cables for A, B, GND, 5V wires:
 * Cable (Connector to Encoder):
     * Male --- Female
 
+### Servo
+
+* PWM Cable
+    * Bare --- PWN Female Connector
+
+### TalonSRX
+
+* CAN wires sticking out of Talon should have either Male or Female Housing
+* PWM cable
+    * Male --- Female
+* PWM cable
+    * Bare -- Male or Female depending on the Talon
+
+White to Yellow
+Black to Green
+
 ### Arduino Wires
 
 * Right-side GND: 22AWG
