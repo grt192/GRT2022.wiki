@@ -39,4 +39,9 @@ Bare A, B, GND and 5V --- A, B, GND, and 5V are crimped into Female Terminals an
 
 Cable (Connector to Encoder):
 Male Terminals and Male Housing --- Female Terminals and Female Housing
+
+### Arduino Wires
+
+* Right-side GND: 22AWG; Bare --- Male Terminal
+
  
