@@ -34,14 +34,15 @@ Draws VERY little current (like 2mA max). Use 22AWG because the encoder housings
 * MALE HOUSING: Molex 70107-0004 Housing
 * MALE TERMINAL: Molex 16020114 Terminals
 
-Cable (Arduino to Connector): 
-Bare A, B, GND and 5V --- A, B, GND, and 5V are crimped into Female Terminals and put into Female Housing.
-
-Cable (Connector to Encoder):
-Male Terminals and Male Housing --- Female Terminals and Female Housing
+Cables for A, B, GND, 5V wires:
+* Cable (Arduino to Connector): 
+    * Bare --- Female
+* Cable (Connector to Encoder):
+    * Male --- Female
 
 ### Arduino Wires
 
-* Right-side GND: 22AWG; Bare --- Male Terminal
+* Right-side GND: 22AWG
+    * Bare --- Male Terminal
 
  
