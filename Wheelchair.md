@@ -35,10 +35,8 @@ Draws VERY little current (like 2mA max). Use 22AWG because the encoder housings
 * MALE TERMINAL: Molex 16020114 Terminals
 
 Cables for A, B, GND, 5V wires:
-* Cable (Arduino to Connector): 
+* Cable (Arduino to Encoder) 
     * Bare --- Female
-* Cable (Connector to Encoder):
-    * Male --- Female
 
 ### Servo
 
@@ -51,19 +49,17 @@ Cables for A, B, GND, 5V wires:
 
 Cables for CAN:
 * CAN wires sticking out of Talon should have either Male or Female Housing
-* PWM cable (outside controls box)
-    * Male --- Female
-* PWM cable (inside controls box)
+* PWM cable (inside AND outside the controls box)
     * Bare -- Male or Female depending on the Talon
+    * Make it long af
 
 White to Yellow, Black to Green
 
 Cables for V/GND:
-* Black and red cables coming out of Talon should have Anderson connector
-* Longer cable (outside controls box)
-    * Anderson --- Anderson
-* Cable (inside controls box)
-    * Anderson -- Bare
+* Black and red cables coming out of Talon should already have Anderson connector
+* Red/Black Cable
+    * Anderson -- Bare (Screwed onto Buck Converter)
+    * Make it long
 
 ### Arduino Wires
 
