@@ -4,7 +4,7 @@ The encoder in question: [AMT102-V](https://www.digikey.com/en/products/detail/c
 Its datasheet: https://www.cuidevices.com/product/resource/amt10.pdf
 ## Wiring an encoder
 
-In the case of MetroMini, connections are soldered. (Someone fact-check me here.)
+In the case of MetroMini, connections are soldered.
 1. Connect 5V on encoder to 5V on Arduino
 2. Connect G on encoder to GND on Arduino
 3. Connect A on encoder to some # pin on Arduino; do same for B. These numbers will be used in the code to read signals.
