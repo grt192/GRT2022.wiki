@@ -4,6 +4,8 @@
 
 **22AWG** -- 0.92 max current for power transmission, 7 max current for chassis wiring. Quick Internet searches indicate that 22 gauge should generally work for anything connected to the Arduino. It will also fit into the female pin headers; also, CAN wires are generally 22 gauge so it'll fit into the brassy CAN crimps.
 
+TODO add max wire gauge (any gauge smaller will accommodate more current)
+
 ## Components
 
 1. Arduino Uno
