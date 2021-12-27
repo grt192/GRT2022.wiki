@@ -77,10 +77,9 @@ VOUT+/VOUT-
 
 * Group of 2 wires for Button
 * Group of 2 wires from Button and Encoder to GND
-^ can probably be stuck into one hole
+* 3 wires from Encoder
 * PWM cable from Servo
 * PWM cable from Potentiometer
-* 3 wires from Encoder
 * 2 thicc cables from the Breaker
 
 
