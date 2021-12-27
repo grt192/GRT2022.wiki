@@ -34,11 +34,15 @@ Cables for A, B, 5V wires:
     * Male Latch Housing --- Female Latch Housing (Encoder port) (outside CBOX)
     * Bare --- Female Latch Housing (inside CBOX)
 
+_CBOX CONNECTION: LATCH HOUSING_
+
 ### Servo
 
 * PWM Cable
     * Bare --- PWN Female Connector (inside CBOX)
     * May need another PWM cable... depending on how far the Servo is from the CBOX and how long the built-in PWM Servo cable is
+
+_CBOX CONNECTION: PWN CABLE PORT_
 
 ### TalonSRX
 
@@ -47,13 +51,7 @@ Cables for A, B, 5V wires:
 Cable connected to Talon CAN wires:
 * PWM cable
     * Bare -- Male or Female depending on the Talon (inside CBOX)
-    * Make long enough so that Black PWM wire can be twisted in with the other two wires (and be soldered on PWM)
-
-
-as;dfjakldfjasdjfalsdjfalskdjALDFJASDJAJSKFJLSDJFALSDFAJKDFJAS
-_+_FAPSDFASD9F-0A9DS0FASKFPOASDJFKLASDF
-WHAT TO DO ABOUT TALON BLACK PWM WIRE THAT SHOULD BE CONNECTED W/ BUTTON/ENCODER LATCH HOUSING AND TWISTED IN
-
+        * Make long enough so that Black PWM wire can be twisted in with the other two wires (and be soldered on PWM)
 
 White to Yellow, Black to Green
 
@@ -64,24 +62,21 @@ Cables for V/GND:
 ### Other Wires
 
 * Triple wire twist from Button/TalonSRX/Encoder
-    * [Whatever connection the component requires] --- 3 wires --- Latch Housing
+    * [Whatever connection the component requires] --- 2 wires --- Latch Housing
     * Latch Housing --- Bare
     * Bare --- Male Terminal (22AWG)
 * Double wire twist from Potentiometer/Encoder
     * Bare --- Male Terminal (22AWG)
 
+_CBOX CONNECTION: LATCH HOUSING_
+
 ### Button
 
-* Whatever the button connection is for LED V+ and NC wires --- Latch Housing (outside CBOX)
-* Two-wire (LED V+ and NC): Bare --- Latch Housing (inside CBOX)
+* For LED V+ and NC wires:
+    * Whatever the button connection is for LED V+ and NC wires --- Latch Housing (outside CBOX)
+    * Bare --- Latch Housing (inside CBOX)
 
-### Buck Converter
-
-VIN+/VIN- have two cables soldered onto them; cables are inside box
-
-VOUT+/VOUT-
-
-_INSIDE THE CBOX_
+_CBOX CONNECTION: LATCH HOUSING_
 
 ### Breaker
 
@@ -92,14 +87,14 @@ Two cables, both split into 3.
 * 3 cables
     * Bare --- 1 Anderson Connector
     * Bare --- Bare
-    * Bare --- Screwed onto Buck
+    * Bare --- Soldered onto Buck
 
 2nd Cable: Other V+ (Red)
 * Ring crimp -- Bare
 * 3 cables
     * Bare --- 1 Anderson Connector 
     * Bare --- Bare
-    * Bare --- Screwed onto Buck
+    * Bare --- Soldered onto Buck
 
 _CBOX CONNECTION: NOTHING_
 
