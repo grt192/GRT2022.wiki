@@ -14,3 +14,11 @@ https://towardsdatascience.com/getting-started-nvidia-jetson-nano-object-detecti
 https://automaticaddison.com/how-to-set-up-a-camera-for-nvidia-jetson-nano/
 
 https://forums.developer.nvidia.com/t/opencv-videocapture-doesnt-work/160486
+
+## Obtaining world coordinates of target for robot navigation
+
+1. Calibrate camera (does not need to occur on Jetson). Obtain camera matrices
+2. Using camera matrices, undistort the images from the camera
+3. Generate a vision pipeline for specific target to obtain camera xyz coordinates
+4. Obtain camera coordinates using the pipeline
+5. 
