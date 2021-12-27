@@ -35,13 +35,15 @@ Draws VERY little current (like 2mA max). Use 22AWG because the encoder housings
 * MALE TERMINAL: Molex 16020114 Terminals
 
 Cables for A, B, GND, 5V wires:
-* Cable (Arduino to Encoder) 
+* 3-wire Cable (Arduino to Encoder) 
     * Bare --- Female
+    * 22AWG
 
 ### Servo
 
 * PWM Cable
     * Bare --- PWN Female Connector
+    * 22AWG
 
 ### TalonSRX
 
@@ -52,6 +54,7 @@ Cables for CAN:
 * PWM cable
     * Bare -- Male or Female depending on the Talon
     * Make long enough so that white PWM wire can be twisted in with the other two wires (and be soldered on PWM)
+    * 22 AWG
 
 White to Yellow, Black to Green
 
@@ -72,6 +75,24 @@ Cables for V/GND:
 VIN+/VIN- have two cables soldered onto them; cables are inside box
 
 VOUT+/VOUT-
+
+### Breaker
+
+Two cables, both split into 3. 
+
+1st Cable: V+ (+12V) (Black)
+* Ring crimp --- Bare
+* 3 cables
+    * Bare --- 1 Anderson Connector
+    * Bare --- Bare
+    * Bare --- Screwed onto Buck
+
+2nd Cable: Other V+ (Red)
+* Ring crimp -- Bare
+* 3 cables
+    * Bare --- 1 Anderson Connector 
+    * Bare --- Bare
+    * Bare --- Screwed onto Buck
 
 ## Things coming out of the controls box
 
