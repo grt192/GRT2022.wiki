@@ -49,21 +49,39 @@ Cables for A, B, GND, 5V wires:
 
 Cables for CAN:
 * CAN wires sticking out of Talon should have either Male or Female Housing
-* PWM cable (inside AND outside the controls box)
+* PWM cable
     * Bare -- Male or Female depending on the Talon
-    * Make it long af
+    * Make long enough so that white PWM wire can be twisted in with the other two wires (and be soldered on PWM)
 
 White to Yellow, Black to Green
 
 Cables for V/GND:
 * Black and red cables coming out of Talon should already have Anderson connector
 * Red/Black Cable
-    * Anderson -- Bare (Screwed onto Buck Converter)
-    * Make it long
+    * Anderson -- Bare (Screwed/soldered? onto Buck Converter)
 
 ### Arduino Wires
 
 * Right-side GND: 22AWG
     * Bare --- Male Terminal
+
+### Button
+
+### Buck Converter
+
+VIN+/VIN- have two cables soldered onto them; cables are inside box
+
+VOUT+/VOUT-
+
+## Things coming out of the controls box
+
+* Group of 2 wires for Button
+* Group of 2 wires from Button and Encoder to GND
+^ can probably be stuck into one hole
+* PWM cable from Servo
+* PWM cable from Potentiometer
+* 3 wires from Encoder
+* 2 thicc cables from the Breaker
+
 
  
