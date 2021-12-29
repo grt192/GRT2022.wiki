@@ -1,3 +1,6 @@
+## Circuit
+[Circuit Diagram](https://slack-files.com/T023P5ETH2T-F02S1JME962-b358ec4f91)
+
 ## General notes
 
 * https://www.powerstream.com/Wire_Size.htm
