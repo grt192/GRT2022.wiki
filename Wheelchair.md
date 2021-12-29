@@ -84,13 +84,9 @@ _CBOX CONNECTION: LATCH HOUSING_
 
 ### Button
 
-* For LED V+ and NC wires:
-    * Whatever the button connection is for LED V+ and NC wires --- Latch Housing (outside CBOX)
+* LED V+ / NC / GND wires:
+    * Whatever the button connection is --- Latch Housing (outside CBOX)
     * Bare --- Latch Housing (inside CBOX)
-
-* GND wire:
-    * Whatever the button connection is for GND --- 1-Pin Housing (outside)
-    * Bare --- 1-Pin Housing (inside)
 
 _CBOX CONNECTION: LATCH HOUSING + 1-Pin Housing_
 
@@ -126,8 +122,7 @@ _CBOX CONNECTION: PWM CABLE PORT_
 
 ## Things coming out of the controls box
 
-* Group of 2 wires for Button
-* Button ground wire
+* 3 Button wires
 * Encoder ground wire
 * 3 wires from Encoder
 * PWM cable from Servo
