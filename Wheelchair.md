@@ -38,8 +38,11 @@ Cables for A, B, 5V wires:
 * 3-wire Cable (Arduino to Encoder) 
     * Male Latch Housing --- Female Latch Housing (Encoder port) (outside CBOX)
     * Bare --- Female Latch Housing (inside CBOX)
+* Encoder GND wire
+    * Male 1-Pin Housing --- Female 1-Pin Housing (outside)
+    * Bare --- Female 1-Pin Housing (inside)
 
-_CBOX CONNECTION: LATCH HOUSING_
+_CBOX CONNECTION: LATCH HOUSING + 1-Pin Housing_
 
 ### Servo
 
@@ -72,6 +75,8 @@ Cables for V/GND:
     * Bare --- Male Terminal (22AWG)
 * Double wire twist from Potentiometer/Encoder
     * Bare --- Male Terminal (22AWG)
+* Double wire twist from Encoder/Button
+    * Bare --- Male Terminal (22AWG)
 
 _CBOX CONNECTION: LATCH HOUSING_
 
@@ -81,7 +86,11 @@ _CBOX CONNECTION: LATCH HOUSING_
     * Whatever the button connection is for LED V+ and NC wires --- Latch Housing (outside CBOX)
     * Bare --- Latch Housing (inside CBOX)
 
-_CBOX CONNECTION: LATCH HOUSING_
+* GND wire:
+    * Whatever the button connection is for GND --- 1-Pin Housing (outside)
+    * Bare --- 1-Pin Housing (inside)
+
+_CBOX CONNECTION: LATCH HOUSING + 1-Pin Housing_
 
 ### Breaker
 
@@ -114,7 +123,8 @@ _CBOX CONNECTION: PWM CABLE PORT_
 ## Things coming out of the controls box
 
 * Group of 2 wires for Button
-* Group of 2 wires from Button and Encoder to GND
+* Button ground wire
+* Encoder ground wire
 * 3 wires from Encoder
 * PWM cable from Servo
 * PWM cable from Potentiometer
