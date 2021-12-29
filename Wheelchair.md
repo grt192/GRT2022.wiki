@@ -110,9 +110,8 @@ _CBOX CONNECTION: NOTHING_
 
 *Replace PWM connectors w/ latch connectors*
 
-* PWM Cable for OTB/VCC/GND (connects Potentiometer to Controls Box)
-* PWM Cable (inside Controls Box)
-    * Then 5V Wire from Encoder is twisted with the VCC wire
+* PWM Cable for OTB/VCC/GND (outside)
+* PWM Cable (inside)
 
 _CBOX CONNECTION: PWM CABLE PORT_
 
