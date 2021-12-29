@@ -46,6 +46,8 @@ _CBOX CONNECTION: LATCH HOUSING + 1-Pin Housing_
 
 ### Servo
 
+*Replace PWM connectors w/ latch connectors*
+
 * PWM Cable
     * Bare --- Female Latch Connector (inside CBOX)
     * May need another cable... depending on how far the Servo is from the CBOX and how long the built-in PWM Servo cable is
