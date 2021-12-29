@@ -88,7 +88,7 @@ _CBOX CONNECTION: LATCH HOUSING + 1-Pin Housing_
 
 ### Breaker
 
-Two cables, both split into 3. 
+Two 6AWG cables, both split into 3. 
 
 1st Cable: V+ (+12V) (Black)
 * Ring crimp --- Bare
