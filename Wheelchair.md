@@ -47,8 +47,8 @@ _CBOX CONNECTION: LATCH HOUSING + 1-Pin Housing_
 ### Servo
 
 * PWM Cable
-    * Bare --- PWN Female Connector (inside CBOX)
-    * May need another PWM cable... depending on how far the Servo is from the CBOX and how long the built-in PWM Servo cable is
+    * Bare --- Female Latch Connector (inside CBOX)
+    * May need another cable... depending on how far the Servo is from the CBOX and how long the built-in PWM Servo cable is
 
 _CBOX CONNECTION: PWN CABLE PORT_
 
@@ -113,6 +113,8 @@ Two cables, both split into 3.
 _CBOX CONNECTION: NOTHING_
 
 ### Potentiometer
+
+*Replace PWM connectors w/ latch connectors*
 
 * PWM Cable for OTB/VCC/GND (connects Potentiometer to Controls Box)
 * PWM Cable (inside Controls Box)
