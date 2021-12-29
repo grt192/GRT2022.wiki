@@ -69,15 +69,11 @@ Cables for V/GND:
 * Black and red cables coming out of Talon should already have Anderson connector
 * Check BREAKER section
 
-### Other Wires
+### Other Wires (for soldering)
 
 * Triple wire twist from Button/TalonSRX/Encoder
-    * [Whatever connection the component requires] --- 2 wires --- Latch Housing
-    * Latch Housing --- Bare
     * Bare --- Male Terminal (22AWG)
 * Double wire twist from Potentiometer/Encoder
-    * Bare --- Male Terminal (22AWG)
-* Double wire twist from Encoder/Button
     * Bare --- Male Terminal (22AWG)
 
 _CBOX CONNECTION: LATCH HOUSING_
