@@ -22,3 +22,8 @@ https://forums.developer.nvidia.com/t/opencv-videocapture-doesnt-work/160486
 3. Generate a vision pipeline for specific target to obtain camera xyz coordinates
 4. Obtain camera coordinates using the pipeline
 5. 
+
+## TODO for 1/6
+- test network tables connection (if it can even connect at all) https://www.youtube.com/watch?v=aLTKQZUc6gA
+- test headless jetson nano setup https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#setup-headless
+- why doesn't the ethernet connection work?
