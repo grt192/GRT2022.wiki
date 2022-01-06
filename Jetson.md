@@ -24,6 +24,7 @@ https://forums.developer.nvidia.com/t/opencv-videocapture-doesnt-work/160486
 5. 
 
 ## TODO for 1/6
+- **try connecting Jetson to radio through ethernet**. can also attempt to run python code from personal laptop whilst on robot radio wifi network
 - test network tables connection (if it can even connect at all) https://www.youtube.com/watch?v=aLTKQZUc6gA
 - test headless jetson nano setup https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#setup-headless
 - why doesn't the ethernet connection work?
