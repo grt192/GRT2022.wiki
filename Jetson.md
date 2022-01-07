@@ -19,13 +19,27 @@ http://icrobotics.org/cms/index.php/first/177-nvidia-jetson-nano-image-pipeline-
 
 [PDF] https://www.chiefdelphi.com/uploads/default/original/3X/0/6/065b0069b2d82c8a6f0873632cce6b426076d7eb.pdf
 
+[The Incomplete Guide to Using the TX1 for FRC] https://docs.google.com/document/d/13AoeIFF3kKoX3-IzGBw2naoREyNXJA3SDAEPcFOD_VM/edit#
+
+[ZebraVision Paper] https://drive.google.com/file/d/0B8hPVHrmVeDgUWtLbDVmbFV3Y3M/edit?resourcekey=0-um3pQqwNAqqzq7uVZA1U2A
+
 ## Obtaining world coordinates of target for robot navigation
 
 1. Calibrate camera (does not need to occur on Jetson). Obtain camera matrices
 2. Using camera matrices, undistort the images from the camera
 3. Generate a vision pipeline for specific target to obtain camera xyz coordinates
 4. Obtain camera coordinates using the pipeline
-5. 
+5. Send values over NetworkTables
+6. On robot code: calculate world coordinates using formulas. You should be able to obtain the angle to the target using the focal length, frame size, camera coordinates, etc. If you want distance as well, find a known object (eg. the target's bounding box) and scale based on its pixel dimensions and real-life dimensions.
+7. Account for latency
+
+## Accounting for latency when performing visual servo-ing
+
+1. Measure the physical latency of the USB camera (https://www.youtube.com/watch?v=gMj7ojyvqUc), vision processing latency, and the latency to transmit data from the Jetson to the robot code
+    * `NetworkTable.setUpdateRate(0.01)` Default refresh rate is 10Hz, this sets it to 100Hz
+2. Keep a running history of the robot's pose: pose and timestamp
+3. Continuously process frames on the Jetson, and transmit the processed data (eg. target coordinates) and the image timestamp
+4. Consider the latency measured in part 1, and adjust the proposed shooting vector by the difference in pose from when the image was taken and the pose now
 
 ## TODO for 1/6
 - **try connecting Jetson to radio through ethernet**. can also attempt to run python code from personal laptop whilst on robot radio wifi network
