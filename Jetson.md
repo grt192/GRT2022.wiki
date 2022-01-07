@@ -17,6 +17,8 @@ https://forums.developer.nvidia.com/t/opencv-videocapture-doesnt-work/160486
 
 http://icrobotics.org/cms/index.php/first/177-nvidia-jetson-nano-image-pipeline-development-and-integration-with-frc-robot
 
+[PDF] https://www.chiefdelphi.com/uploads/default/original/3X/0/6/065b0069b2d82c8a6f0873632cce6b426076d7eb.pdf
+
 ## Obtaining world coordinates of target for robot navigation
 
 1. Calibrate camera (does not need to occur on Jetson). Obtain camera matrices
