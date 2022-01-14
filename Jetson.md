@@ -41,7 +41,6 @@ http://icrobotics.org/cms/index.php/first/177-nvidia-jetson-nano-image-pipeline-
 3. Continuously process frames on the Jetson, and transmit the processed data (eg. target coordinates) and the image timestamp
 4. Consider the latency measured in part 1, and adjust the proposed shooting vector by the difference in pose from when the image was taken and the pose now
 
-## TODO for 1/6
-- **try connecting Jetson to radio through ethernet**. can also attempt to run python code from personal laptop whilst on robot radio wifi network
-- test network tables connection (if it can even connect at all) https://www.youtube.com/watch?v=aLTKQZUc6gA
-- test headless jetson nano setup https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#setup-headless
+## gstreamer
+
+2020 robot Jetson: `gst-launch-1.0 -v v4l2src ! image/jpeg ! jpegdec ! 'video/x-raw, width=1280, height=720' ! videoconvert ! xvimagesink`
