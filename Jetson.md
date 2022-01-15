@@ -3,6 +3,7 @@ use https://developer.nvidia.com/embedded/jetson-nano-developer-kit for fast ima
 ## Streaming to ShuffleBoard
 
 requires installing cscore on the jetson: https://robotpy.readthedocs.io/en/stable/install/cscore.html
+
 example w/ opencv: https://github.com/robotpy/robotpy-cscore/blob/main/examples/dual_cameraserver.py
 
 ## Failing to get camera stream
