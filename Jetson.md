@@ -30,6 +30,8 @@ http://icrobotics.org/cms/index.php/first/177-nvidia-jetson-nano-image-pipeline-
 
 [ZebraVision Paper] https://drive.google.com/file/d/0B8hPVHrmVeDgUWtLbDVmbFV3Y3M/edit?resourcekey=0-um3pQqwNAqqzq7uVZA1U2A
 
+https://elinux.org/Jetson/FRC_Setup#Step_6:_Installing_GStreamer
+
 ## Obtaining world coordinates of target for robot navigation
 
 1. Calibrate camera (does not need to occur on Jetson). Obtain camera matrices
