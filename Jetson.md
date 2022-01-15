@@ -44,3 +44,10 @@ http://icrobotics.org/cms/index.php/first/177-nvidia-jetson-nano-image-pipeline-
 ## gstreamer
 
 2020 robot Jetson: `gst-launch-1.0 -v v4l2src ! image/jpeg ! jpegdec ! 'video/x-raw, width=1280, height=720' ! videoconvert ! xvimagesink`
+
+Attempted but failed: `gst-launch-1.0 -v v4l2src ! image/jpeg ! jpegdec ! 'video/x-raw, width=1280, height=720, exposure_auto=1, exposure_absolute=50' ! videoconvert ! xvimagesink`
+
+## TODOs
+
+* What is the smallest image resolution we can use without sacrificing processing quality? (4'' of tape should be at least 2 pixels)
+    * https://docs.wpilib.org/en/stable/docs/software/vision-processing/axis-camera/camera-settings.html
