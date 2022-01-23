@@ -1,21 +1,6 @@
 use https://developer.nvidia.com/embedded/jetson-nano-developer-kit for fast images brrrrrrrr
 
-## Streaming to ShuffleBoard
-
-requires installing cscore on the jetson: https://robotpy.readthedocs.io/en/stable/install/cscore.html
-
-example w/ opencv: https://github.com/robotpy/robotpy-cscore/blob/main/examples/dual_cameraserver.py
-
-## Failing to get camera stream
-
-Check USB connection:
-`ls /dev/video0`
-
-Had to install video utils v4l2src
-
-Had to `sudo apt-get install libcanberra-gtk-module`
-
-Helpful links:
+## Helpful links:
 
 https://towardsdatascience.com/getting-started-nvidia-jetson-nano-object-detection-and-classification-161ad566d594
 
@@ -33,6 +18,13 @@ http://icrobotics.org/cms/index.php/first/177-nvidia-jetson-nano-image-pipeline-
 
 https://elinux.org/Jetson/FRC_Setup#Step_6:_Installing_GStreamer
 
+## Streaming to ShuffleBoard
+
+Requires installing cscore on the jetson: https://robotpy.readthedocs.io/en/stable/install/cscore.html
+* Oddly, installing via the CLI didn't work. I had to manually install the `.deb` file.
+
+Example w/ opencv: https://github.com/robotpy/robotpy-cscore/blob/main/examples/dual_cameraserver.py
+
 ## Obtaining world coordinates of target for robot navigation
 
 1. Calibrate camera (does not need to occur on Jetson). Obtain camera matrices
@@ -40,11 +32,23 @@ https://elinux.org/Jetson/FRC_Setup#Step_6:_Installing_GStreamer
 3. Generate a vision pipeline for specific target to obtain camera xyz coordinates
 4. Obtain camera coordinates using the pipeline
 5. Send values over NetworkTables
-6. On robot code: calculate world coordinates using formulas. You should be able to obtain the angle to the target using the focal length, frame size, camera coordinates, etc. If you want distance as well, find a known object (eg. the target's bounding box) and scale based on its pixel dimensions and real-life dimensions.
+6. On robot code: calculate world coordinates using formulas. You should be able to obtain the angle to the target using the focal length, frame size, camera coordinates, etc. If you want distance as well, find a known object (eg. the target's bounding box) and scale based on its pixel dimensions and real-life dimensions. (Or for distance, use trig! And known angles!)
 7. Account for latency
 
-## Accounting for latency when performing visual servo-ing
+## Latency
 
+### Reducing latency
+
+https://firstmncsa.org/2019/04/04/frc-2019-camera-best-practices/
+
+* Reduce resolution
+* Increase compression
+
+### Measuring latency
+
+https://www.youtube.com/watch?v=gMj7ojyvqUc
+
+### Accounting for latency when visual servo-ing
 1. Measure the physical latency of the USB camera (https://www.youtube.com/watch?v=gMj7ojyvqUc), vision processing latency, and the latency to transmit data from the Jetson to the robot code
     * `NetworkTable.setUpdateRate(0.01)` Default refresh rate is 10Hz, this sets it to 100Hz
 2. Keep a running history of the robot's pose: pose and timestamp
@@ -56,6 +60,13 @@ https://elinux.org/Jetson/FRC_Setup#Step_6:_Installing_GStreamer
 2020 robot Jetson: `gst-launch-1.0 -v v4l2src ! image/jpeg ! jpegdec ! 'video/x-raw, width=1280, height=720' ! videoconvert ! xvimagesink`
 
 Attempted but failed: `gst-launch-1.0 -v v4l2src ! image/jpeg ! jpegdec ! 'video/x-raw, width=1280, height=720, exposure_auto=1, exposure_absolute=50' ! videoconvert ! xvimagesink`
+
+## Failing to get camera stream
+
+* Check USB connection:
+`ls /dev/video0`
+* Install video utils `v4l2src`
+* `sudo apt-get install libcanberra-gtk-module`
 
 ## TODOs
 
