@@ -77,3 +77,4 @@ Attempted but failed: `gst-launch-1.0 -v v4l2src ! image/jpeg ! jpegdec ! 'video
 
 * What is the smallest image resolution we can use without sacrificing processing quality? (4'' of tape should be at least 2 pixels)
     * https://docs.wpilib.org/en/stable/docs/software/vision-processing/axis-camera/camera-settings.html
+* https://unix.stackexchange.com/questions/602518/ssh-connection-client-loop-send-disconnect-broken-pipe-or-connection-reset
