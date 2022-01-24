@@ -18,6 +18,11 @@ http://icrobotics.org/cms/index.php/first/177-nvidia-jetson-nano-image-pipeline-
 
 https://elinux.org/Jetson/FRC_Setup#Step_6:_Installing_GStreamer
 
+## General Jetson Stuff
+
+`scp -r .git grt192@10.1.92.94:~/GRT2022Vision`
+
+
 ## Streaming to ShuffleBoard
 
 Requires installing cscore on the jetson: https://robotpy.readthedocs.io/en/stable/install/cscore.html
