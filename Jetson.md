@@ -28,6 +28,8 @@ For some reason `apt get` didn't work to download cscore. Instead download the b
 
 https://software.opensuse.org/download.html?project=home%3Aauscompgeek%3Arobotpy&package=python3-cscore
 
+`sudo apt install ./python3-cscore_2021.0.2-1_arm64.deb`
+
 ## Streaming to ShuffleBoard
 
 Requires installing cscore on the jetson: https://robotpy.readthedocs.io/en/stable/install/cscore.html
