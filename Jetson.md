@@ -22,6 +22,11 @@ https://elinux.org/Jetson/FRC_Setup#Step_6:_Installing_GStreamer
 
 `scp -r .git grt192@10.1.92.94:~/GRT2022Vision`
 
+## Installing cscore
+
+For some reason `apt get` didn't work to download cscore. Instead download the binary package and install the Debian file.
+
+https://software.opensuse.org/download.html?project=home%3Aauscompgeek%3Arobotpy&package=python3-cscore
 
 ## Streaming to ShuffleBoard
 
