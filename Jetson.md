@@ -20,6 +20,8 @@ https://elinux.org/Jetson/FRC_Setup#Step_6:_Installing_GStreamer
 
 ## General Jetson Stuff
 
+Copy code:
+
 `scp -r .git grt192@10.1.92.94:~/GRT2022Vision`
 
 ## Installing cscore
@@ -79,6 +81,64 @@ Attempted but failed: `gst-launch-1.0 -v v4l2src ! image/jpeg ! jpegdec ! 'video
 `ls /dev/video0`
 * Install video utils `v4l2src`
 * `sudo apt-get install libcanberra-gtk-module`
+
+## Using udev to name cameras
+
+```
+SUBSYSTEM=="video4linux", ATTRS{idVendor}=="045e", ATTRS{idProduct}=="0779", SYMLINK+="cam/turret"
+
+SUBSYSTEM=="video4linux", ATTRS{idVendor}=="045e", ATTRS{idProduct}=="0810", SYMLINK+="cam/intake"
+```
+
+## Jetson static IP
+
+https://elinux.org/Jetson/FRC_Setup#Step_3:_Configuring_Jetpack_Networking
+
+`interfaces`
+```
+auto <code>06:be:0f:b3:a3:55</code>
+iface <code>06:be:0f:b3:a3:55</code> inet static
+address 192.168.55.1 
+netmask 255.255.255.0
+gateway 192.168.55.100
+network 192.168.55.0
+broadcast 192.168.55.255
+dns-nameservers 8.8.8.8 8.8.8.4
+dns-search google.com
+```
+
+`interfaces.net`
+```
+auto <code>00:04:4b:e6:70:90</code>
+iface enx00044b669328 inet static
+address 192.168.55.1
+netmask 255.255.255.0
+gateway 192.168.55.100
+network 192.168.55.0
+broadcast 192.168.55.255
+dns-nameservers 8.8.8.8 8.8.8.4
+dns-search google.com
+```
+
+`interfaces.robot`
+```
+auto <code>00:04:4b:e6:70:90</code>
+iface <code>00:04:4b:e6:70:90</code> inet static
+address 10.1.92.12
+netmask 255.0.0.0
+gateway 10.1.92.1
+network 10.0.0.0
+broadcast 10.1.92.255
+dns-nameservers 8.8.8.8 8.8.8.4
+```
+
+## Upgrading Python
+
+https://docs.python-guide.org/starting/install3/linux/
+
+## Rebuilding OpenCV
+
+https://jkjung-avt.github.io/opencv-on-nano/
 
 ## TODOs
 
