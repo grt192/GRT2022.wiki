@@ -140,6 +140,8 @@ https://docs.python-guide.org/starting/install3/linux/
 
 https://jkjung-avt.github.io/opencv-on-nano/
 
+https://stackoverflow.com/questions/62429798/how-to-use-cmake-to-build-opencv-with-python-3-instead-of-python-2
+
 
 ## TODOs
 
