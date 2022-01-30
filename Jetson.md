@@ -140,6 +140,7 @@ https://docs.python-guide.org/starting/install3/linux/
 
 https://jkjung-avt.github.io/opencv-on-nano/
 
+
 ## TODOs
 
 * What is the smallest image resolution we can use without sacrificing processing quality? (4'' of tape should be at least 2 pixels)
