@@ -142,6 +142,8 @@ https://jkjung-avt.github.io/opencv-on-nano/
 
 https://stackoverflow.com/questions/62429798/how-to-use-cmake-to-build-opencv-with-python-3-instead-of-python-2
 
+https://stackoverflow.com/questions/38051220/when-build-opencv-could-not-find-the-file-cv2-so
+
 
 ## TODOs
 
