@@ -144,6 +144,7 @@ https://stackoverflow.com/questions/62429798/how-to-use-cmake-to-build-opencv-wi
 
 https://stackoverflow.com/questions/38051220/when-build-opencv-could-not-find-the-file-cv2-so
 
+https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
 
 ## TODOs
 
