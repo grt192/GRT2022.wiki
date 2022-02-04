@@ -146,6 +146,8 @@ https://stackoverflow.com/questions/38051220/when-build-opencv-could-not-find-th
 
 https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
 
+https://stackoverflow.com/questions/36201282/install-opencv-for-python3
+
 ## TODOs
 
 * What is the smallest image resolution we can use without sacrificing processing quality? (4'' of tape should be at least 2 pixels)
