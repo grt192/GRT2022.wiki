@@ -24,6 +24,10 @@ Copy code:
 
 `scp -r .git grt192@10.1.92.94:~/GRT2022Vision`
 
+## Checking bandwidth
+
+https://docs.wpilib.org/en/stable/docs/networking/networking-introduction/measuring-bandwidth-usage.html
+
 ## Installing cscore
 
 For some reason `apt get` didn't work to download cscore. Instead download the binary package and install the Debian file.
