@@ -24,6 +24,9 @@ Copy code:
 
 `scp -r .git grt192@10.1.92.94:~/GRT2022Vision`
 
+Check USB camera resolutions:
+`v4l2-ctl -d /dev/video0 --list-formats-ext`
+
 ## Checking bandwidth
 
 https://docs.wpilib.org/en/stable/docs/networking/networking-introduction/measuring-bandwidth-usage.html
