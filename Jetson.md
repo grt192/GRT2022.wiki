@@ -158,6 +158,15 @@ https://docs.opencv.org/4.x/d7/d9f/tutorial_linux_install.html
 
 https://stackoverflow.com/questions/36201282/install-opencv-for-python3
 
+## Steps for new Jetson
+
+* Flash using Jetpack and SD card https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#write
+* Install packages: `tmux` (https://unix.stackexchange.com/a/362117)
+* Config static IP for Jetson (10.1.92.XXX)
+* Clone repo / or SSH files and run code
+* During testing/comp: run `tmux` then the python script so that putty doesn't close
+
+
 ## TODOs
 
 * What is the smallest image resolution we can use without sacrificing processing quality? (4'' of tape should be at least 2 pixels)
