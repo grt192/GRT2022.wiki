@@ -27,6 +27,9 @@ Copy code:
 Check USB camera resolutions:
 `v4l2-ctl -d /dev/video0 --list-formats-ext`
 
+Check USB camera camera settings (ex. exposure range)
+`v4l2-ctl -d /dev/video0 --list-ctrls`
+
 ## Checking bandwidth
 
 https://docs.wpilib.org/en/stable/docs/networking/networking-introduction/measuring-bandwidth-usage.html
