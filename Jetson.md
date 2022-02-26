@@ -30,6 +30,9 @@ Check USB camera resolutions:
 Check USB camera camera settings (ex. exposure range)
 `v4l2-ctl -d /dev/video0 --list-ctrls`
 
+Exposure doesn't work (setting via OpenCV):
+https://github.com/opencv/opencv/issues/9738
+
 ## Checking bandwidth
 
 https://docs.wpilib.org/en/stable/docs/networking/networking-introduction/measuring-bandwidth-usage.html
@@ -101,6 +104,10 @@ SUBSYSTEM=="video4linux", ATTRS{idVendor}=="045e", ATTRS{idProduct}=="0810", SYM
 ```
 
 ## Jetson static IP
+
+https://linux.m2osw.com/setup-static-network-jetson-tx2
+
+or
 
 https://elinux.org/Jetson/FRC_Setup#Step_3:_Configuring_Jetpack_Networking
 
