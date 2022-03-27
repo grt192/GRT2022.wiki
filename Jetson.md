@@ -113,8 +113,8 @@ https://elinux.org/Jetson/FRC_Setup#Step_3:_Configuring_Jetpack_Networking
 
 `interfaces`
 ```
-auto <code>06:be:0f:b3:a3:55</code>
-iface <code>06:be:0f:b3:a3:55</code> inet static
+auto eth0
+iface eth0 inet static
 address 192.168.55.1 
 netmask 255.255.255.0
 gateway 192.168.55.100
@@ -126,8 +126,8 @@ dns-search google.com
 
 `interfaces.net`
 ```
-auto <code>00:04:4b:e6:70:90</code>
-iface enx00044b669328 inet static
+auto eth0
+iface eth0 inet static
 address 192.168.55.1
 netmask 255.255.255.0
 gateway 192.168.55.100
@@ -139,8 +139,8 @@ dns-search google.com
 
 `interfaces.robot`
 ```
-auto <code>00:04:4b:e6:70:90</code>
-iface <code>00:04:4b:e6:70:90</code> inet static
+auto eth0
+iface eth0 inet static
 address 10.1.92.12
 netmask 255.0.0.0
 gateway 10.1.92.1
