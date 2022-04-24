@@ -123,7 +123,7 @@ _CBOX CONNECTION: PWM CABLE PORT_
 * PWM cable from Potentiometer
 * 2 thicc (?) cables from the Breaker
 
-# Arduino: Encoders
+# Arduino - Encoders
 
 Quad encoder: [AMT102-V](https://www.digikey.com/en/products/detail/cui-devices/AMT102-V/827015)
 
