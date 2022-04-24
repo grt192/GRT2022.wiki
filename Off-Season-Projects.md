@@ -4,18 +4,11 @@ Currently houses:
 
 # Wheelchair Wiring Notes
 
-## Circuit
 [Circuit Diagram](https://slack-files.com/T023P5ETH2T-F02S1JME962-b358ec4f91)
 
-## General notes
+https://www.powerstream.com/Wire_Size.htm
 
-* https://www.powerstream.com/Wire_Size.htm
-
-**22AWG** -- 0.92 max current for power transmission, 7 max current for chassis wiring. Quick Internet searches indicate that 22 gauge should generally work for anything connected to the Arduino. It will also fit into the female pin headers; also, CAN wires are generally 22 gauge so it'll fit into the brassy CAN crimps.
-
-TODO add max wire gauge (any gauge smaller will accommodate more current)
-
-## Components
+**Components**
 
 1. Arduino Uno
 2. Breaker
@@ -26,9 +19,9 @@ TODO add max wire gauge (any gauge smaller will accommodate more current)
 7. Servo
 8. AMT10 Encoder
 
-## Cables needed
+**Cables needed**
 
-### AMT10 Encoder
+**AMT10 Encoder**
 
 [Datasheet](https://www.cuidevices.com/product/resource/amt10.pdf)
 
@@ -50,7 +43,7 @@ Cables for A, B, 5V wires:
 
 _CBOX CONNECTION: LATCH HOUSING + 1-Pin Housing_
 
-### Servo
+**Servo**
 
 *Replace PWM connectors w/ latch connectors*
 
@@ -60,7 +53,7 @@ _CBOX CONNECTION: LATCH HOUSING + 1-Pin Housing_
 
 _CBOX CONNECTION: PWN CABLE PORT_
 
-### TalonSRX
+**TalonSRX**
 
 [Talon User Guide](https://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
 
@@ -75,7 +68,7 @@ Cables for V/GND:
 * Black and red cables coming out of Talon should already have Anderson connector
 * Check BREAKER section
 
-### Other Wires (for soldering)
+**Other Wires** (for soldering)
 
 * Triple wire twist from Button/TalonSRX/Encoder
     * Bare --- Male Terminal (22AWG)
@@ -84,7 +77,7 @@ Cables for V/GND:
 
 _CBOX CONNECTION: LATCH HOUSING_
 
-### Button
+**Button**
 
 * LED V+ / NC / GND wires:
     * Whatever the button connection is --- Latch Housing (outside CBOX)
@@ -92,7 +85,7 @@ _CBOX CONNECTION: LATCH HOUSING_
 
 _CBOX CONNECTION: LATCH HOUSING + 1-Pin Housing_
 
-### Breaker
+**Breaker**
 
 Two 6AWG cables, both split into 3. 
 
@@ -112,7 +105,7 @@ Two 6AWG cables, both split into 3.
 
 _CBOX CONNECTION: NOTHING_
 
-### Potentiometer
+**Potentiometer**
 
 *Replace PWM connectors w/ latch connectors*
 
@@ -121,7 +114,7 @@ _CBOX CONNECTION: NOTHING_
 
 _CBOX CONNECTION: PWM CABLE PORT_
 
-## Things coming out of the controls box
+**Things coming out of the controls box**
 
 * 3 Button wires
 * Encoder ground wire
@@ -130,5 +123,88 @@ _CBOX CONNECTION: PWM CABLE PORT_
 * PWM cable from Potentiometer
 * 2 thicc (?) cables from the Breaker
 
+# Arduino: Encoders
+
+Quad encoder: [AMT102-V](https://www.digikey.com/en/products/detail/cui-devices/AMT102-V/827015)
+
+Datasheet: https://www.cuidevices.com/product/resource/amt10.pdf
+
+**Wiring an encoder**
+
+In the case of MetroMini, connections are soldered.
+1. Connect 5V on encoder to 5V on Arduino
+2. Connect G on encoder to GND on Arduino
+3. Connect A on encoder to some # pin on Arduino; do same for B. These numbers will be used in the code to read signals.
+
+**Coding for an encoder**
+In this example, A is connected to pin #2 and B is connected to pin #3.
+
+You can install the Arduino Encoder library (https://www.arduino.cc/reference/en/libraries/encoder/). See example code in the GitHub repository. You pass in pin numbers to the Encoder object constructor, which then allows you to read the encoder position.
+
+You can also write custom code, **as described below**:
+
+Define the pin numbers for A and B connections.
+The code works by continually running `loop()`, which checks for a pulse (when pulse A has changed to HIGH). Then it will grab the B signal, the previous A signal, and the current A signal to determine whether the encoder is rotating CCW or CW, and the number of ticks. Variables `counter` and `currentDir` are updated.
+
+There are probably typos.
+
+
+	// Rotary Encoder Inputs
+	#define A 2
+	#define B 3
+
+	int counter = 0;
+	int currentStateA;
+	int lastStateA;
+	String currentDir ="";
+
+	void setup() {
+
+		// Set encoder pins as inputs
+		pinMode(A, INPUT);
+		pinMode(B,INPUT);
+
+		// Setup Serial Monitor (for printing)
+		Serial.begin(9600);
+
+		// Read the initial state of A
+		lastStateA = digitalRead(A);
+	}
+
+	void loop() {
+		
+		// Read the current state of A
+		currentStateA = digitalRead(A);
+
+		// If last and current state of A are different, then pulse occurred
+		// React to only 1 state change to avoid double count
+		if (currentStateA != lastStateA  && currentStateA == HIGH){
+
+			// If the B state is different than the A state then
+			// The encoder is rotating CCW so decrement
+			if (digitalRead(B) != currentStateA) {
+				counter --;
+				currentDir ="CCW";
+			} else {
+				// Encoder is rotating CW so increment
+				counter ++;
+				currentDir ="CW";
+			}
+
+			// Now currentDir and counter store direction and # of ticks, respectively
+			Serial.print("Direction: ");
+			Serial.print(currentDir);
+			Serial.print(" | Counter: ");
+			Serial.println(counter);
+		}
+
+		// Remember last A state
+		lastStateA = currentStateA;
+
+		// Put in a slight delay to help debounce the reading
+		delay(1);
+	}
+
+Sources: https://howtomechatronics.com/tutorials/arduino/rotary-encoder-works-use-arduino/ and https://lastminuteengineers.com/rotary-encoder-arduino-tutorial
 
  
