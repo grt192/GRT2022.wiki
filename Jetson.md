@@ -1,5 +1,17 @@
 use https://developer.nvidia.com/embedded/jetson-nano-developer-kit for fast images brrrrrrrr
 
+
+## Camera FOV
+
+Microsoft Lifecam 3000 HD:
+* Diagonal FOV is 68.5 degrees
+* Calculate horz. and vert. FOV using http://vrguy.blogspot.com/2013/04/converting-diagonal-field-of-view-and.html
+* Aspect ratio 4:3
+* Horz = 57.15 degrees
+* Vert = 44.44 degrees
+
+Results: If camera is rotated 90 degrees so the horizontal becomes the vertical, the camera can remain fixed and still have the hub in its FOV throughout the entire distance range.
+
 ## Helpful links:
 
 https://towardsdatascience.com/getting-started-nvidia-jetson-nano-object-detection-and-classification-161ad566d594
