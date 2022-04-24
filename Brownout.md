@@ -39,7 +39,7 @@ There are a couple of issues so far:
 >What I was imaging before is for us to make our own Motor class so that we can separate the subsystem's target power setting from the actual motor setting, and these two values will be different if we're trying to draw too much power. So in subsystem.update it does GRTMotor.setPower to request a certain amount of power, and in PowerController.update() we can actually distribute how much power we actually have based on those requests and our pretuned weights/priorities
 * Also, the goal of brownout prevention is to _prevent_ brownout, not just detect it and scale back motor powers. Therefore you'll probably need to figure out some power-current relationship for the drivetrain motors, for example, so you can scale back motor powers _before_ power is drawn in the subsystem.
 
-# Aditi's Points Below
+### Aditi's Points Below
 - While talking to Phil, he brought up a few ideas:
 1. Turning on and off subsystems until they actually need to be used (ex: Climb)
 2. Ranking Subsystems by power usage to see where we can cut down voltage use(run by seth)
